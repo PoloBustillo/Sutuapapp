@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "SUNTUAP",
+    "slug": "suntuap-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#d71a21"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.suntuap.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SUNTUAP necesita acceso a la cámara para capturar recibos.",
+        "NSPhotoLibraryUsageDescription": "SUNTUAP necesita acceso a la galería para seleccionar imágenes."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#d71a21"
+      },
+      "package": "org.suntuap.mobile",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "scheme": "suntuap",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SUNTUAP necesita acceso a la cámara para capturar recibos."
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "http://localhost:8000/api",
+      "eas": {
+        "projectId": "your-project-id"
+      },
+      "googleClientId": "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+    }
+  }
+}
